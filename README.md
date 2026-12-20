@@ -514,7 +514,7 @@ https://github.com/DAADrarat/Project5.git
 
 # 8. 서울 3개 구 복지 위기가구 발굴 시스템(IT-GEO) 대용량 DB 설계 및 적재
 
-> **데이터베이스 설계·구축 팀 프로젝트 (MySQL 8 / MySQL Workbench)**  
+> **데이터베이스 설계·구축 팀 프로젝트 (MySQL 8 / MySQL Workbench / Claude Opus 5.5)**  
 > 구로·양천·영등포 3개 구의 건물(7.3만 동)과 가구·개인(107만 명) 데이터를 서비스에 연동하기 위해, 4개 도메인 구조의 관계형 DB를 설계하고 지정 경로 CSV 일괄 적재(`LOAD DATA LOCAL INFILE`)와 임시 테이블 분배 방식으로 구축한 프로젝트
 
 ---
